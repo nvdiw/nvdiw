@@ -43,7 +43,7 @@
     <img alt="Python" src="https://img.shields.io/badge/Python-254768?style=flat-square" />
     <img alt="SQLite" src="https://img.shields.io/badge/SQLite-23526A?style=flat-square" />
   </p>
-  <p><a href="https://www.magnal.ir">Live site</a> · <a href="https://github.com/nvdiw/magnal">Private repository</a></p>
+  <p><a href="https://www.magnal.ir"><strong>magnal.ir</strong></a> · <a href="https://github.com/nvdiw/magnal">Private repository</a></p>
 </td>
 </tr>
 </table>
@@ -63,7 +63,7 @@
     <img alt="NumPy" src="https://img.shields.io/badge/NumPy-264C67?style=flat-square" />
     <img alt="Pandas" src="https://img.shields.io/badge/Pandas-39345D?style=flat-square" />
   </p>
-  <p><a href="https://github.com/nvdiw/backtest_trade_engine">Private repository</a></p>
+  <p><a href="https://github.com/nvdiw/backtest_trade_engine">Public repository</a></p>
 </td>
 </tr>
 </table>
